@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emmanor — فريق الشركة</title>
+<meta name="description" content="فريق Emmanor: الأدوار، المهارات، وحالة العمل.">
+<style>
+:root{
+  --cream:#faf6ee; --sand:#f1e9d8; --gold:#b8873b; --gold-soft:#e3c99a;
+  --ink:#231f1a; --ink-soft:#5c5348; --line:#e0d5c0; --card:#fffdf8;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--cream); color:var(--ink);
+  font-family:"Segoe UI","Tahoma","Noto Naskh Arabic",system-ui,sans-serif;
+  line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header.hero{
+  background:linear-gradient(160deg,#fffdf8 0%,var(--sand) 100%);
+  border-bottom:1px solid var(--line); padding:64px 0 52px; text-align:center;
+}
+.kicker{
+  display:inline-block; font-size:13px; letter-spacing:2px; color:var(--gold);
+  border:1px solid var(--gold-soft); border-radius:999px; padding:6px 16px; margin-bottom:22px;
+}
+h1{margin:0 0 14px; font-size:clamp(30px,5vw,46px); font-weight:800; letter-spacing:-.5px}
+h1 span{color:var(--gold)}
+.lead{margin:0 auto; max-width:620px; color:var(--ink-soft); font-size:clamp(15px,2.2vw,18px)}
+.stats{display:flex; gap:14px; justify-content:center; flex-wrap:wrap; margin-top:34px}
+.stat{
+  background:var(--card); border:1px solid var(--line); border-radius:16px;
+  padding:16px 26px; min-width:130px;
+}
+.stat b{display:block; font-size:26px; color:var(--gold); line-height:1.2}
+.stat span{font-size:13px; color:var(--ink-soft)}
+main{padding:56px 0 24px}
+.section-head{display:flex; align-items:baseline; justify-content:space-between; gap:16px; margin-bottom:26px; flex-wrap:wrap}
+h2{margin:0; font-size:clamp(22px,3.4vw,30px)}
+.section-head p{margin:0; color:var(--ink-soft); font-size:14px}
+.grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:20px}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:18px;
+  padding:22px 22px 18px; box-shadow:0 1px 0 rgba(0,0,0,.02);
+  display:flex; flex-direction:column;
+}
+.card-head{display:flex; align-items:center; justify-content:space-between; gap:10px}
+.card h3{margin:0; font-size:19px}
+.badge{
+  font-size:11px; color:#2f6b3a; background:#e8f3e6; border:1px solid #cfe4cb;
+  border-radius:999px; padding:3px 10px; white-space:nowrap;
+}
+.role{margin:6px 0 12px; color:var(--gold); font-size:13px; font-weight:600}
+.work{margin:0 0 14px; font-size:14.5px; color:var(--ink)}
+.chips{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px}
+.chip{
+  font-size:11.5px; color:var(--ink-soft); background:var(--sand);
+  border-radius:7px; padding:3px 9px; direction:ltr; font-family:ui-monospace,Menlo,Consolas,monospace;
+}
+.last{margin:auto 0 0; padding-top:12px; border-top:1px dashed var(--line); font-size:12px; color:var(--ink-soft)}
+footer{border-top:1px solid var(--line); background:var(--sand); padding:28px 0; margin-top:40px}
+footer .wrap{display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:13px; color:var(--ink-soft)}
+@media (max-width:520px){
+  header.hero{padding:44px 0 36px}
+  .grid{grid-template-columns:1fr}
+  .stat{flex:1 1 40%; padding:12px 14px}
+  main{padding:38px 0 16px}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">EMMANOR</span>
+    <h1>فريق <span>Emmanor</span></h1>
+    <p class="lead">ستاشر موظف، كل واحد له دور واضح ومهارات محددة وشغل ماشي. الصفحة دي بتعرض الفريق وحالة العمل لحظة بلحظة.</p>
+    <div class="stats">
+      <div class="stat"><b>16</b><span>موظف</span></div>
+      <div class="stat"><b>75</b><span>مهارة مسندة</span></div>
+      <div class="stat"><b>١٠٠٪</b><span>متابعة يومية</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="section-head">
+    <h2>الفريق</h2>
+    <p>الدور · الشغل الحالي · المهارات · آخر نشاط</p>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <div class="card-head">
+        <h3>مصطفى</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">السوشيال ميديا</p>
+      <p class="work">خطة أسبوع السوشيال وأول ٣ بوستات جاهزين للنشر</p>
+      <div class="chips"><span class="chip">ig-plan</span><span class="chip">ig-caption</span><span class="chip">ig-carousel</span><span class="chip">ig-story</span><span class="chip">ig-reel</span><span class="chip">ig-audit</span><span class="chip">ig-viral</span><span class="chip">ig-profile</span><span class="chip">ig-comment</span><span class="chip">ig-reply</span><span class="chip">ig-dm</span><span class="chip">ig-repurpose</span><span class="chip">ig-human</span><span class="chip">seo-aeo-geo</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٩:١٠ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>نبيل</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">المحتوى</p>
+      <p class="work">سكريبتات ريل ١٥ ثانية لصفحة EmmànorStore + أوصاف المنتجات الضعيفة</p>
+      <div class="chips"><span class="chip">ig-caption</span><span class="chip">ig-human</span><span class="chip">canvas-design</span><span class="chip">theme-factory</span><span class="chip">arabic-copywriting-dialects</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ١١:٣٦ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>كريم</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">الإعلانات</p>
+      <p class="work">مسودة خطة اختبار إعلانات EmmànorStore بعد قراءة Content Library (بدون ميزانية) + خطة ميديا عرض كمارا</p>
+      <div class="chips"><span class="chip">ig-audit</span><span class="chip">ig-viral</span><span class="chip">canvas-design</span><span class="chip">mena-marketing-localization</span><span class="chip">mena-growth-channels</span></div>
+      <p class="last">آخر نشاط: ٢٠ ديسمبر ٩:١٦ ص</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>عبده</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">أسعار المنافسين</p>
+      <p class="work">الخمس مواقع الباقيين + مراجعة الأسعار المشطوبة</p>
+      <div class="chips"><span class="chip">pdf</span><span class="chip">xlsx</span><span class="chip">compare-shopping-prices</span><span class="chip">mena-pricing-packaging</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٧:٢٦ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>حسام</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">الأرقام والتقارير</p>
+      <p class="work">تقرير أرقام اليوم + حساب التسعير وهامش الربح</p>
+      <div class="chips"><span class="chip">xlsx</span><span class="chip">pptx</span><span class="chip">web-artifacts-builder</span><span class="chip">mena-commerce-pos-accounting</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ١١:٣٥ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>عمرو</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">تقني المتجر</p>
+      <p class="work">أعطال المتجر والشيك أوت + متابعة حكايتك وصفحات الهبوط</p>
+      <div class="chips"><span class="chip">pdf</span><span class="chip">webapp-testing</span><span class="chip">frontend-design</span><span class="chip">claude-api</span><span class="chip">mcp-builder</span><span class="chip">mena-payments</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٩:١٦ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>طارق</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">فحص الموقع</p>
+      <p class="work">فحص رحلة الشراء من الموبايل كزبون</p>
+      <div class="chips"><span class="chip">webapp-testing</span><span class="chip">discernment-nudge</span></div>
+      <p class="last">آخر نشاط: ٢٠ ديسمبر ٨:٠٢ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>سيد</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">الأوردرات</p>
+      <p class="work">سجل أوردرات اليوم + نص سياسة الاستبدال والاسترجاع</p>
+      <div class="chips"><span class="chip">docx</span><span class="chip">xlsx</span><span class="chip">mena-customer-support</span><span class="chip">mena-payments</span></div>
+      <p class="last">آخر نشاط: ٢٠ ديسمبر ٦:٠٧ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>تامر</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">الترندات</p>
+      <p class="work">رصد ترندات مصر اللي تنفع للمتجر</p>
+      <div class="chips"><span class="chip">ig-viral</span><span class="chip">market-gap-analysis</span><span class="chip">ecommerce-keyword-research</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٩:٠٨ ص</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>مصمم التيشيرتات</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">تصميم Printlet</p>
+      <p class="work">أول منتجات Printlet + قراءة سكيلات الموضة والحرفة الإبداعية</p>
+      <div class="chips"><span class="chip">canvas-design</span><span class="chip">algorithmic-art</span><span class="chip">theme-factory</span></div>
+      <p class="last">آخر نشاط: ١٨ ديسمبر ٨:٢٨ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>وحدة الفيديو</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">الفيديو والريلز</p>
+      <p class="work">خط إنتاج الفيديو (الاستوديو) + ريل جاهز</p>
+      <div class="chips"><span class="chip">ig-reel</span><span class="chip">ig-repurpose</span><span class="chip">algorithmic-art</span><span class="chip">slack-gif-creator</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٥:٥١ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>شريف</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">السكرتير والمدير التنفيذي</p>
+      <p class="work">تقرير اليوم المجمّع + تجميع عروض العملاء</p>
+      <div class="chips"><span class="chip">docx</span><span class="chip">pptx</span><span class="chip">internal-comms</span><span class="chip">doc-coauthoring</span><span class="chip">skill-creator</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٤:٢٨ ص</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>مسئول جذب العملاء</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">جذب العملاء</p>
+      <p class="work">قائمة عملاء محتملين من الكومنتات والـDM</p>
+      <div class="chips"><span class="chip">ig-comment</span><span class="chip">ig-dm</span><span class="chip">ig-reply</span><span class="chip">mena-customer-support</span><span class="chip">mena-sales-playbooks</span></div>
+      <p class="last">آخر نشاط: ٢٠ ديسمبر ٧:٥٨ م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>الستوك والمصادر</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role"></p>
+      <p class="work">مراقبة الموردين الثمانية مرتين يومياً + مطابقة منتجات المتجر مع صفحات الموردين + متابعة تركيبات المتغيرات الخمسة.</p>
+      <div class="chips"><span class="chip">pdf</span><span class="chip">xlsx</span><span class="chip">webapp-testing</span><span class="chip">mena-logistics</span></div>
+      <p class="last">آخر نشاط: ٢٠ ديسمبر ٢٠٢٦، مرور ٦م</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>مكتب الشركة 3D</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role"></p>
+      <p class="work">تحديث صفحة المكتب بالستايل والقرارات الجديدة</p>
+      <div class="chips"><span class="chip">web-artifacts-builder</span><span class="chip">frontend-design</span><span class="chip">algorithmic-art</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ٣:٠٧ ص</p>
+    </article>
+    <article class="card">
+      <div class="card-head">
+        <h3>فارس</h3>
+        <span class="badge">نشط</span>
+      </div>
+      <p class="role">تطوير الشركة</p>
+      <p class="work">دفعات السكيلات وخريطة المسؤوليات وقاعدة الشغل</p>
+      <div class="chips"><span class="chip">skill-creator</span><span class="chip">arabic-ux-writing</span><span class="chip">egyptian-copy` (التلاتة دول في `skills/`)</span><span class="chip">و`SkillSpector` و`security-audit-skill` من الدفعة الأولى (بيتنصبوا بـ`skills/install-skills.sh</span></div>
+      <p class="last">آخر نشاط: ١٩ ديسمبر ١١:٣٤ م</p>
+    </article>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© 2026 Emmanor</span>
+    <span>صفحة الفريق — تُحدَّث مع كل تسليم</span>
+  </div>
+</footer>
+</body>
+</html>
