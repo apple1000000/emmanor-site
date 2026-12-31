@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:26:03+0200",
+  "generated_at": "2026-12-31T14:28:14+0200",
   "staff_count": 19,
   "skills_in_repo": 397,
-  "delivered_today": 5,
+  "delivered_today": 6,
   "handed_to_coordinator": 3,
   "agents": [
     {
@@ -106,8 +106,8 @@
       "name": "جذب العملاء",
       "role": "جذب العملاء",
       "skills": 8,
-      "delivered_today": false,
-      "delivery_state": "none"
+      "delivered_today": true,
+      "delivery_state": "on_main"
     },
     {
       "id": 14,
