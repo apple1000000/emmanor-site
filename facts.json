@@ -1,141 +1,161 @@
 {
-  "generated_at": "2026-12-31T09:17:09+0200",
+  "generated_at": "2026-12-31T14:22:07+0200",
   "staff_count": 19,
   "skills_in_repo": 397,
-  "delivered_today": 6,
+  "delivered_today": 4,
+  "handed_to_coordinator": 3,
   "agents": [
     {
       "id": 1,
       "name": "مصطفى",
       "role": "السوشيال",
       "skills": 30,
-      "delivered_today": false
+      "delivered_today": true,
+      "delivery_state": "on_main"
     },
     {
       "id": 2,
       "name": "نبيل",
       "role": "المحتوى",
       "skills": 19,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 3,
       "name": "كريم",
       "role": "الإعلانات",
       "skills": 14,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 4,
       "name": "عبده",
       "role": "أسعار المنافسين",
       "skills": 6,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 5,
       "name": "حسام",
       "role": "الأرقام",
       "skills": 10,
-      "delivered_today": true
+      "delivered_today": false,
+      "delivery_state": "handed"
     },
     {
       "id": 6,
       "name": "عمرو",
       "role": "تقني المتجر",
       "skills": 20,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 7,
       "name": "طارق",
       "role": "فحص الموقع",
       "skills": 5,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 8,
       "name": "سيد",
       "role": "الأوردرات",
       "skills": 10,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 9,
       "name": "تامر",
       "role": "الترندات",
       "skills": 4,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 10,
       "name": "مصمم التيشيرتات",
       "role": "مصمم التيشيرتات",
       "skills": 4,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 11,
       "name": "وحدة الفيديو",
       "role": "وحدة الفيديو",
       "skills": 190,
-      "delivered_today": true
+      "delivered_today": false,
+      "delivery_state": "handed"
     },
     {
       "id": 12,
       "name": "شريف",
       "role": "السكرتير",
       "skills": 6,
-      "delivered_today": true
+      "delivered_today": true,
+      "delivery_state": "on_main"
     },
     {
       "id": 13,
       "name": "جذب العملاء",
       "role": "جذب العملاء",
       "skills": 8,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 14,
       "name": "الستوك والمصادر",
       "role": "الستوك والمصادر",
       "skills": 7,
-      "delivered_today": true
+      "delivered_today": false,
+      "delivery_state": "handed"
     },
     {
       "id": 15,
       "name": "مكتب الشركة 3D",
       "role": "مكتب الشركة 3D",
       "skills": 2,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 17,
       "name": "الهوية البصرية",
       "role": "الهوية البصرية",
       "skills": 20,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 19,
       "name": "مسؤول الجودة",
       "role": "مسؤول الجودة",
       "skills": 10,
-      "delivered_today": true
+      "delivered_today": true,
+      "delivery_state": "on_main"
     },
     {
       "id": 20,
       "name": "مهندس إنتاج الطباعة",
       "role": "مهندس إنتاج الطباعة",
       "skills": 13,
-      "delivered_today": false
+      "delivered_today": false,
+      "delivery_state": "none"
     },
     {
       "id": 21,
       "name": "مسؤول محتوى المنتجات",
       "role": "مسؤول محتوى المنتجات",
       "skills": 10,
-      "delivered_today": true
+      "delivered_today": true,
+      "delivery_state": "on_main"
     }
   ]
 }
