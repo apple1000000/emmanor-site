@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:37:07+0200",
+  "generated_at": "2026-12-31T21:44:10+0200",
   "staff_count": 19,
   "skills_in_repo": 403,
   "delivered_today": 6,
@@ -65,7 +65,7 @@
       "id": 8,
       "name": "سيد",
       "role": "الأوردرات",
-      "skills": 10,
+      "skills": 13,
       "delivered_today": false,
       "delivery_state": "none"
     },
@@ -113,7 +113,7 @@
       "id": 14,
       "name": "الستوك والمصادر",
       "role": "الستوك والمصادر",
-      "skills": 7,
+      "skills": 8,
       "delivered_today": false,
       "delivery_state": "handed"
     },
