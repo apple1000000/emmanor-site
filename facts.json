@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:28:14+0200",
+  "generated_at": "2026-12-31T21:37:07+0200",
   "staff_count": 19,
-  "skills_in_repo": 397,
+  "skills_in_repo": 403,
   "delivered_today": 6,
-  "handed_to_coordinator": 3,
+  "handed_to_coordinator": 4,
   "agents": [
     {
       "id": 1,
@@ -17,7 +17,7 @@
       "id": 2,
       "name": "نبيل",
       "role": "المحتوى",
-      "skills": 19,
+      "skills": 20,
       "delivered_today": false,
       "delivery_state": "none"
     },
@@ -33,7 +33,7 @@
       "id": 4,
       "name": "عبده",
       "role": "أسعار المنافسين",
-      "skills": 6,
+      "skills": 7,
       "delivered_today": false,
       "delivery_state": "none"
     },
@@ -81,9 +81,9 @@
       "id": 10,
       "name": "مصمم التيشيرتات",
       "role": "مصمم التيشيرتات",
-      "skills": 4,
+      "skills": 5,
       "delivered_today": false,
-      "delivery_state": "none"
+      "delivery_state": "handed"
     },
     {
       "id": 11,
@@ -121,7 +121,7 @@
       "id": 15,
       "name": "مكتب الشركة 3D",
       "role": "مكتب الشركة 3D",
-      "skills": 2,
+      "skills": 3,
       "delivered_today": true,
       "delivery_state": "on_main"
     },
@@ -129,7 +129,7 @@
       "id": 17,
       "name": "الهوية البصرية",
       "role": "الهوية البصرية",
-      "skills": 20,
+      "skills": 21,
       "delivered_today": false,
       "delivery_state": "none"
     },
@@ -145,7 +145,7 @@
       "id": 20,
       "name": "مهندس إنتاج الطباعة",
       "role": "مهندس إنتاج الطباعة",
-      "skills": 13,
+      "skills": 14,
       "delivered_today": false,
       "delivery_state": "none"
     },
