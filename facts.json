@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T14:22:07+0200",
+  "generated_at": "2026-12-31T14:26:03+0200",
   "staff_count": 19,
   "skills_in_repo": 397,
-  "delivered_today": 4,
+  "delivered_today": 5,
   "handed_to_coordinator": 3,
   "agents": [
     {
@@ -122,8 +122,8 @@
       "name": "مكتب الشركة 3D",
       "role": "مكتب الشركة 3D",
       "skills": 2,
-      "delivered_today": false,
-      "delivery_state": "none"
+      "delivered_today": true,
+      "delivery_state": "on_main"
     },
     {
       "id": 17,
