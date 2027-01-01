@@ -1,129 +1,51 @@
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>تقارير Emmanor اليومية — 1 يناير 2027</title>
-<meta name="description" content="تقرير كل موظف عن شغله النهاردة: اللي عمله، دليله، اللي واقف عنده، واللي بيقترحه.">
+<title>تقارير الشركة — 1 يناير 2027</title>
 <style>
-:root{--cream:#faf6ee;--sand:#f1e9d8;--gold:#b8873b;--gold-soft:#e3c99a;--ink:#231f1a;--ink-soft:#5c5348;--line:#e0d5c0;--card:#fffdf8}
-*{box-sizing:border-box}html,body{margin:0;padding:0}
-body{background:var(--cream);color:var(--ink);font-family:"Segoe UI","Tahoma","Noto Naskh Arabic",system-ui,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header.hero{background:linear-gradient(160deg,#fffdf8 0%,var(--sand) 100%);border-bottom:1px solid var(--line);padding:56px 0 46px;text-align:center}
-.kicker{display:inline-block;font-size:13px;letter-spacing:2px;color:var(--gold);border:1px solid var(--gold-soft);border-radius:999px;padding:6px 16px;margin-bottom:20px}
-h1{margin:0 0 12px;font-size:clamp(28px,5vw,44px);font-weight:800;letter-spacing:-.5px}
-h1 span{color:var(--gold)}
-.lead{margin:0 auto;max-width:660px;color:var(--ink-soft);font-size:clamp(14px,2.2vw,17px)}
-.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 24px;min-width:120px}
-.stat b{display:block;font-size:26px;color:var(--gold);line-height:1.2}
-.stat span{font-size:13px;color:var(--ink-soft)}
-main{padding:48px 0 24px}
-.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin:34px 0 22px;flex-wrap:wrap}
-h2{margin:0;font-size:clamp(21px,3.2vw,28px)}
-.section-head p{margin:0;color:var(--ink-soft);font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 1px 0 rgba(0,0,0,.02);display:flex;flex-direction:column}
-.card-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.card h3{margin:0;font-size:19px}
-.badge{font-size:11px;color:#2f6b3a;background:#e8f3e6;border:1px solid #cfe4cb;border-radius:999px;padding:3px 10px;white-space:nowrap}
-.badge.idle{color:#8a5a1f;background:#fbf1e0;border-color:#ecd9b8}
-.role{margin:6px 0 14px;color:var(--gold);font-size:13px;font-weight:600}
-h4{margin:14px 0 6px;font-size:12.5px;letter-spacing:.4px;color:var(--ink-soft);text-transform:uppercase}
-ul{margin:0;padding-inline-start:18px}
-li{font-size:14px;margin-bottom:6px}
-li.more{color:var(--ink-soft);font-size:12.5px;list-style:none;margin-inline-start:-18px}
-code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;background:var(--sand);border-radius:5px;padding:1px 5px;direction:ltr;display:inline-block}
-strong{font-weight:700}
-.ev{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12.5px;background:var(--sand);border-radius:8px;padding:8px 10px;direction:ltr;text-align:left;word-break:break-word;margin:0}
-.ev span{display:block;padding:2px 0;border-bottom:1px dashed rgba(0,0,0,.06);unicode-bidi:plaintext}
-.ev span:last-child{border-bottom:0}
-.empty{color:var(--ink-soft);font-size:13.5px;margin:0}
-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-th,td{text-align:right;padding:12px 14px;font-size:13.5px;border-bottom:1px solid var(--line)}
-th{background:var(--sand);font-size:12.5px;color:var(--ink-soft);font-weight:600}
-tr:last-child td{border-bottom:0}
-td.mono{font-family:ui-monospace,Menlo,Consolas,monospace;direction:ltr;text-align:left;font-size:12px}
-footer{border-top:1px solid var(--line);background:var(--sand);padding:26px 0;margin-top:44px}
-footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ink-soft)}
-@media(max-width:520px){header.hero{padding:40px 0 34px}.grid{grid-template-columns:1fr}.stat{flex:1 1 40%;padding:12px 14px}main{padding:34px 0 16px}}
-</style>
-</head>
-<body>
-<header class="hero">
-  <div class="wrap">
-    <span class="kicker">EMMANOR · تقارير يومية</span>
-    <h1>تقارير <span>الفريق</span></h1>
-    <p class="lead">كل موظف كتب تقريره بنفسه على لوحته في ريبو الشركة. الصفحة دي بتتولّد من اللوحات نفسها — مفيش سطر مكتوب بإيد، واللي مكتبش بيظهر «مبعتش».</p>
-    <div class="stats">
-      <div class="stat"><b>2</b><span>بعتوا النهاردة</span></div>
-      <div class="stat"><b>22</b><span>مبعتوش</span></div>
-      <div class="stat"><b>24</b><span>إجمالي الأدوار</span></div>
-    </div>
-  </div>
-</header>
-<main class="wrap">
-  <div class="section-head">
-    <h2>بعتوا النهاردة — 2</h2>
-    <p>1 يناير 2027</p>
-  </div>
-  <div class="grid">
-    <article class="card">
-      <div class="card-head"><h3>فارس</h3><span class="badge">بعت النهاردة</span></div>
-      <p class="role">التطوير</p>
-      <h4>اللي عمله</h4>
-      <ul><li><strong>آلية إجبار استخدام السكيل — اتنفذت في مكانين:</strong> <code>company-facts.py</code> بقى يحسب التسليم «من غير سكيل» ومش بيعدّه، و<code>company-push.py</code> بيرفض الدفعة قبل الكوميت لو أي لوحة ناقصة السطرين.</li><li><strong>القاعدة اتكتبت في مكان واحد:</strong> <code>board/README.md</code> بند ٨ + القالب في <code>_index.md</code> — الشكل بالحرف، والاستثناء المكتوب، وإيه اللي بيتحقق منه.</li><li><strong>مراجعة الجودة الأسبوعية اتكلفت رسميًا:</strong> <code>workflows/WEEKLY-SKILL-AUDIT.md</code> + سطر التكليف على لوحة ١٩.</li><li><strong>القياس قبل:</strong> ١ من ٢٠ لوحة فيها سطر سكيل صحيح (مصطفى ٠١). الباقي ١٩ لأ.</li></ul>
-      <h4>الدليل</h4><p class="ev"><span>company/scripts/company-facts.py</span><span>company/scripts/company-push.py</span><span>company/board/README.md</span><span>company/board/_index.md</span><span>workflows/WEEKLY-SKILL-AUDIT.md</span><span>company/board/19-quality.md — الـSHA بيتسجل من اللي رفع.</span></p>
-      <h4>واقف عند</h4>
-      <ul><li><strong>مفيش.</strong> التنفيذ خلص ومستني رفع.</li></ul>
-      <h4>بيقترح</h4>
-      <ul><li>أول ما يترفع: أقرا لوحة اليوم من main وأتأكد إن الأقسام الخمسة طلعت بالأرقام الصح.</li><li>مراجعة الهوية البصرية (١٧).</li></ul>
-    </article>
-    <article class="card">
-      <div class="card-head"><h3>التحريك والموشن جرافيك</h3><span class="badge">بعت النهاردة</span></div>
-      <p class="role"></p>
-      <h4>اللي عمله</h4>
-      <ul><li>شريط اللوجو: صفوف ٠..٢٥٩ = <strong>٢٦٠px</strong> بالظبط في 9:16، و<strong>١٨٣px</strong> في 4:5 (نسبة واحدة، ١٣٫٦٪).</li><li>الكابشن: من y=١٢٨١ لـy=١٤٦٣، يعني <strong>تحت ١٦٢٠ بـ١٥٧px</strong>، وتحته ٤٥٦px للفريم. في 4:5: ٨٧٤..١٠٥٦، وآخر ٢١١px فاضي.</li><li>الصوت: AAC 48kHz على كل mp4. القياس: <strong>−70 LUFS · peak −inf</strong> لأن المحتوى صامت.</li><li>الشفافية: <code>alpha_mode=1</code> على الأربع ملفات، واتفحصت بتركيبها على خلفية فاتحة — مفيش هالة سودة على الحروف.</li></ul>
-      <h4>الدليل</h4><p class="ev"><span>company/deliverables/22/MANIFEST.md — كوميت b54e9b8</span></p>
-      <h4>واقف عند</h4>
-      <ul><li>٣ بنود تحت في «محتاج قرار» — شفافية لوحة الكابشن · تأكيد نصوص الريل من صفحة المنتج · الصوت الصامت</li></ul>
-      <h4>بيقترح</h4>
-      <ul><li>نسخة كابشنز عامة لأي ريل (مش ks-005) بمجرد ما بند ١ و٢ يتحسموا.</li><li>لو عايز: أضيف حركة للشريط في أول ٣ ث بدل ثابت.</li></ul>
-    </article>
-  </div>
-  <div class="section-head">
-    <h2>مبعتش — 22</h2>
-    <p>آخر تقرير على لوحته، واللي واقف عنده من المرة الأخيرة</p>
-  </div>
-  <table><thead><tr><th>الموظف</th><th>الدور</th><th>آخر تقرير</th><th>واقف عند</th></tr></thead><tbody>
-<tr><td>مصطفى</td><td>السوشيال</td><td>٣١ ديسمبر ٢٠٢٦، ١١:٣٥ م</td><td><strong>الوتيرة:</strong> السكيل بيقول <strong>بوست واحد في اليوم كحد أقصى</strong>، وخطة الأسبوع الحالية فيها ٥ نوافذ في اليوم. التعارض ده مينفعش أحسمه أنا — لازم إب</td></tr>
-<tr><td>نبيل</td><td>المحتوى</td><td>٣١ ديسمبر ٢٠٢٦، ٢:٢٥ م</td><td>—</td></tr>
-<tr><td>كريم</td><td>الإعلانات</td><td>٣٠ ديسمبر ٢٠٢٦، ١٠:٣٥ م</td><td>—</td></tr>
-<tr><td>عبده</td><td>أسعار المنافسين</td><td>٢٩ ديسمبر ٢٠٢٦، من ٧:١٣ إلى ٧:٢٧ مساءً بتوقيت القاهرة</td><td>مفيش قرار مطلوب. لم أعدل سعرًا ولم أقدّم طلبًا أو أنشر محتوى للعملاء.</td></tr>
-<tr><td>حسام</td><td>الأرقام</td><td>٣٠ ديسمبر ٢٠٢٦، ١٠:٤٧ م EET</td><td>لا يوجد قرار حسابي يقدر يعوض البيانات الناقصة. نحتاج توثيق طريقة تسوية سعر المورد والعمولة، تكلفة التغليف، الناقل المستخدم وتكلفته الفعلية، </td></tr>
-<tr><td>عمرو</td><td>تقني المتجر</td><td>٣٠ ديسمبر ٢٠٢٦</td><td>—</td></tr>
-<tr><td>طارق</td><td>فحص الموقع</td><td>٣٠ ديسمبر ٢٠٢٦</td><td>—</td></tr>
-<tr><td>سيد</td><td>الأوردرات</td><td>٣١ ديسمبر ٢٠٢٦، ٢:٢٥ م</td><td><strong>شركة الشحن</strong> — إبراهيم — أول أوردر حقيقي مش هيتشحن قبلها (٣ شركات متاحة، كلهم «إعداد»).</td></tr>
-<tr><td>تامر</td><td>الترندات</td><td>٣٠ ديسمبر ٢٠٢٦، ١٠:٣٥ م</td><td>—</td></tr>
-<tr><td>مصمم التيشيرتات</td><td></td><td>٣١ ديسمبر ٢٠٢٦، ٢:٢٧ م</td><td><strong>٢٠سم ولا ٣٠سم؟</strong> — إبراهيم — متوقف عليه مقاس الطباعة النهائي؛ الحزمتين جاهزين، فالقرار اختيار مش تنفيذ.</td></tr>
-<tr><td>المونتاج والتصدير</td><td></td><td>٣٠ ديسمبر ٢٠٢٦، ١٠:٣٧ م (وحدة الفيديو)</td><td>—</td></tr>
-<tr><td>شريف</td><td>السكرتير</td><td>٣٠ ديسمبر ٢٠٢٦، ١٠:٣٧م</td><td>—</td></tr>
-<tr><td>جذب العملاء</td><td></td><td>٣١ ديسمبر ٢٠٢٦، ٢:٢٥ م</td><td>الـ٥ لينكات الميتة في الـsitemap: تتشال من الـsitemap ولا ترجع للعرض؟ — مسؤول المتجر (عمرو) — متوقف عليه: جوجل بيبعت زوار لصفحات مش معروضة.</td></tr>
-<tr><td>الستوك والمصادر</td><td></td><td>30 ديسمبر 2026، نحو 10:54 م بتوقيت القاهرة.</td><td>—</td></tr>
-<tr><td>مكتب الشركة 3D</td><td></td><td>٣١ ديسمبر ٢٠٢٦، ١٢:٥٠ م</td><td>إرسال قرار تجريبي على أي نقطة استقبال — إبراهيم — <strong>ممنوع من ٢١ ديسمبر</strong>، والبديل المعتمد إن القرار يتبعت في الشات.</td></tr>
-<tr><td>الهوية البصرية</td><td></td><td>٢٩ ديسمبر ٢٠٢٦، ١١:٣٥ م</td><td>—</td></tr>
-<tr><td>مسؤول الجودة</td><td></td><td>٣١ ديسمبر ٢٠٢٦، ١٢:٥٥ م</td><td><strong>«شحن مجاني لأول ١٠٠ أوردر»</strong> — إبراهيم — البانر شغال على الموقع، ومفيش أي حاجة بتقول الـ١٠٠ خلصوا ولا لأ. متوقف عليه: أول كومنت مثبت في كل</td></tr>
-<tr><td>مهندس إنتاج الطباعة</td><td></td><td>مفيش</td><td>كاب ٠٥: تطريز ٩٥ (نسيج الغرزة هو التصميم) ولا DTF ٥٥ (نفس الشكل، مادة مسطحة)؟</td></tr>
-<tr><td>مسؤول محتوى المنتجات</td><td></td><td>٣٠ ديسمبر ٢٠٢٦، ٦:٤٦ مساءً</td><td><strong><code>cawc007</code> و<code>cawc009</code></strong> مالهمش مقاسات ولا ألوان على المتجر، والوصف بيذكر ألوان — محتاجين variants من عمرو قبل الإطلاق.</td></tr>
-<tr><td>توليد الفيديو بالـAI</td><td></td><td>مفيش</td><td>مفيش — السبب: مفيش قرارات معلّقة — الموافقة: main</td></tr>
-<tr><td>الصوت والموسيقى</td><td></td><td>مفيش</td><td>مفيش — السبب: مفيش قرارات معلّقة — الموافقة: main</td></tr>
-<tr><td>السكريبت والقصة</td><td></td><td>مفيش</td><td>١ — تعيين وكيل للدور (main)</td></tr>
-  </tbody></table>
-</main>
-<footer><div class="wrap">
-  <span>مولَّدة من لوحات الشركة — 1 يناير 2027</span>
-  <span>المصدر: ريبو الشركة · مجلد company/board</span>
-</div></footer>
-</body>
-</html>
+ body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:#0f1115;color:#e8eaed;margin:0}
+ .wrap{max-width:980px;margin:0 auto;padding:24px 16px}
+ h1{font-size:22px;margin:0 0 4px}
+ .sub{color:#9aa0a6;font-size:14px;margin-bottom:18px}
+ .cards{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+ .card{background:#171a21;border:1px solid #242833;border-radius:10px;padding:10px 14px;min-width:120px}
+ .card b{display:block;font-size:20px}
+ table{width:100%;border-collapse:collapse;background:#171a21;border-radius:10px;overflow:hidden}
+ th,td{padding:10px 12px;text-align:right;font-size:14px;border-bottom:1px solid #242833;vertical-align:top}
+ th{background:#1d2129;color:#c8ccd2;font-weight:600}
+ .yes{color:#5bd67a} .no{color:#e0736a}
+ footer{color:#7c828a;font-size:12px;margin-top:18px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+</style></head><body><div class="wrap">
+<h1>تقارير الشركة اليومية</h1>
+<div class="sub">1 يناير 2027 — كل حاجة على الصفحة دي متقرأة من لوحات الموظفين.</div>
+<div class="cards">
+ <div class="card"><b>24</b>موظف</div>
+</div>
+<table><thead><tr><th>الموظف</th><th>الدور</th><th>تسليم النهاردة</th><th>آخر تحديث</th><th>مهام مفتوحة</th></tr></thead><tbody>
+<tr><td>نبيل</td><td>المحتوى</td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>كريم</td><td>الإعلانات</td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>حسام</td><td>الأرقام</td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>سيد</td><td>الأوردرات</td><td>—</td><td>2027-01-01</td><td>6</td></tr>
+<tr><td>تامر</td><td>الترندات</td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>مصمم التيشيرتات</td><td></td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>المونتاج والتصدير</td><td></td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>جذب العملاء</td><td></td><td>—</td><td>2027-01-01</td><td>6</td></tr>
+<tr><td>الستوك والمصادر</td><td></td><td>—</td><td>2027-01-01</td><td>2</td></tr>
+<tr><td>فارس</td><td>التطوير</td><td>—</td><td>2027-01-01</td><td>1</td></tr>
+<tr><td>مسؤول الجودة</td><td></td><td>—</td><td>2027-01-01</td><td>10</td></tr>
+<tr><td>مهندس إنتاج الطباعة</td><td></td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>مسؤول محتوى المنتجات</td><td></td><td>—</td><td>2027-01-01</td><td>3</td></tr>
+<tr><td>التحريك والموشن جرافيك</td><td></td><td>—</td><td>2027-01-01</td><td>0</td></tr>
+<tr><td>مصطفى</td><td>السوشيال</td><td>—</td><td>2026-12-31</td><td>3</td></tr>
+<tr><td>عبده</td><td>أسعار المنافسين</td><td>—</td><td>—</td><td>0</td></tr>
+<tr><td>عمرو</td><td>تقني المتجر</td><td>—</td><td>—</td><td>0</td></tr>
+<tr><td>طارق</td><td>فحص الموقع</td><td>—</td><td>2026-12-30</td><td>0</td></tr>
+<tr><td>شريف</td><td>السكرتير</td><td>—</td><td>2026-12-30</td><td>0</td></tr>
+<tr><td>مكتب الشركة 3D</td><td></td><td>—</td><td>2026-12-31</td><td>2</td></tr>
+<tr><td>الهوية البصرية</td><td></td><td>1</td><td>—</td><td>0</td></tr>
+<tr><td>توليد الفيديو بالـAI</td><td></td><td>1</td><td>—</td><td>1</td></tr>
+<tr><td>الصوت والموسيقى</td><td></td><td>1</td><td>—</td><td>1</td></tr>
+<tr><td>السكريبت والقصة</td><td></td><td>1</td><td>—</td><td>0</td></tr>
+</tbody></table>
+<footer><span>كل حاجة على الصفحة دي متقرأة من لوحات الموظفين.</span><span>المصدر: company/board</span></footer>
+</div></body></html>
